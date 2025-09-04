@@ -1,0 +1,49 @@
+{
+  "name": "magpie-node-samples",
+  "version": "1.0.0",
+  "description": "Sample applications demonstrating the Magpie Node.js SDK",
+  "main": "index.js",
+  "scripts": {
+    "basic": "node examples/basic/index.js",
+    "basic:customer": "node examples/basic/customer-example.js",
+    "basic:charge": "node examples/basic/charge-example.js",
+    "advanced": "node examples/advanced-flow/index.js",
+    "advanced:checkout": "node examples/advanced-flow/checkout-example.js",
+    "advanced:payment-links": "node examples/advanced-flow/payment-links-example.js",
+    "typescript": "npx tsx examples/typescript/index.ts",
+    "typescript:build": "tsc --project examples/typescript/tsconfig.json",
+    "typescript:run": "npm run typescript:build && node examples/typescript/dist/index.js",
+    "install-deps": "npm install",
+    "setup": "npm run install-deps && echo 'Please copy .env.example to .env and add your Magpie API keys'"
+  },
+  "keywords": [
+    "magpie",
+    "payments",
+    "nodejs",
+    "sdk",
+    "examples",
+    "samples",
+    "integration"
+  ],
+  "author": "Magpie",
+  "license": "MIT",
+  "dependencies": {
+    "@magpieim/magpie-node": "^1.0.0",
+    "dotenv": "^16.3.1",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/magpieim/magpie-node-samples"
+  }
+}
